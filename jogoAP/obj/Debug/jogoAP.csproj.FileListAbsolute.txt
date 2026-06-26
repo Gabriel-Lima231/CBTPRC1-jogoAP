@@ -1,0 +1,8 @@
+C:\Users\gabri\source\repos\jogoAP\bin\Debug\jogoAP.exe.config
+C:\Users\gabri\source\repos\jogoAP\bin\Debug\jogoAP.exe
+C:\Users\gabri\source\repos\jogoAP\bin\Debug\jogoAP.pdb
+C:\Users\gabri\source\repos\jogoAP\obj\Debug\jogoAP.csproj.AssemblyReference.cache
+C:\Users\gabri\source\repos\jogoAP\obj\Debug\jogoAP.csproj.CoreCompileInputs.cache
+C:\Users\gabri\source\repos\jogoAP\obj\Debug\jogoAP.exe
+C:\Users\gabri\source\repos\jogoAP\obj\Debug\jogoAP.pdb
+C:\Users\gabri\source\repos\jogoAP\obj\Debug\jogoAP.exe.config
